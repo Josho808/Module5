@@ -1,0 +1,10 @@
+﻿namespace StacksAndQueues
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Let's Go Bananas!");
+        }
+    }
+}
